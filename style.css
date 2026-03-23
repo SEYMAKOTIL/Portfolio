@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+}
+
+section {
+    padding: 40px;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+h1 {
+    font-size: 40px;
+    color: #38bdf8;
+}
+
+.links a {
+    margin: 10px;
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
